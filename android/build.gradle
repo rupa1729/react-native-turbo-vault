@@ -1,0 +1,17 @@
+apply plugin: "com.android.library"
+apply plugin: "org.jetbrains.kotlin.android"
+apply plugin: "com.facebook.react"
+
+android{
+  namespace "com.turbovault"
+  compileSdk 36
+
+  defaultConfig{
+    minSdk 24
+  }
+}
+
+dependencies{
+  implementation "com.facebook.react:react-android"
+  implementation "androidx.biometric:biometric:1.1.0"
+}
